@@ -19,3 +19,4 @@
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/osama-haitham-shams) • [Email](mailto:osamahaithamshams@gmail.com)
+<img src="https://raw.githubusercontent.com/osamashams-dev/osamashams-dev/output/snake.svg" width="100%" />
