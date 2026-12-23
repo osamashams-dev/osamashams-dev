@@ -7,13 +7,19 @@
 - 🛠️ Also working with C++, Java, Python and web tools
 - 🐧 Fedora Linux user
 
-## Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,py,dart,flutter,html,css,react,nextjs,flask,sqlite,docker,postman,git,github,linux&perline=8" />
+<h2 align="center">Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,flutter,react,sqlite,docker,git&perline=4" />
 </p>
 
-## Stats
-<p>
-  <img src="https://streak-stats.demolab.com?user=osamashams-dev&theme=tokyonight" />
+<h2 align="center">Stats</h2>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=osamashams-dev&theme=tokyonight" width="80%" />
+  <br>
+  <img src="https://streak-stats.demolab.com?user=osamashams-dev&theme=tokyonight" width="80%" />
+  <br>
+  <img src="https://raw.githubusercontent.com/osamashams-dev/osamashams-dev/output/snake.svg" width="100%" />
 </p>
 <img src="https://raw.githubusercontent.com/osamashams-dev/osamashams-dev/output/snake.svg" width="100%" />
