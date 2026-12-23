@@ -9,9 +9,7 @@
 
 <h2 align="center">Tools</h2>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,py,flutter,react,sqlite,docker,git&perline=4" />
-</p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,flutter,react,sqlite,docker,git&perline=8" />
 
 <h2 align="center">Stats</h2>
 
