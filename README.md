@@ -16,8 +16,7 @@
 <h2 align="center">Stats</h2>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=osamashams-dev&theme=tokyonight" width="80%" />
-  <br>
+ 
   <img src="https://streak-stats.demolab.com?user=osamashams-dev&theme=tokyonight" width="80%" />
   <br>
   <img src="https://raw.githubusercontent.com/osamashams-dev/osamashams-dev/output/snake.svg" width="100%" />
