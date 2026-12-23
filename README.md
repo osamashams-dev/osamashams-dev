@@ -22,4 +22,4 @@
   <br>
   <img src="https://raw.githubusercontent.com/osamashams-dev/osamashams-dev/output/snake.svg" width="100%" />
 </p>
-<img src="https://raw.githubusercontent.com/osamashams-dev/osamashams-dev/output/snake.svg" width="100%" />
+
